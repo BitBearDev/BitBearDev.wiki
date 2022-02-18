@@ -9,6 +9,9 @@ This is my own wiki.
 - [AWS Cloud9](https://aws.amazon.com/jp/cloud9/)
 - [Google Cloud Shell](https://cloud.google.com/shell/)
 
+## Social
+
+- [Twitterのシェアボタンをカスタマイズする](https://cly7796.net/blog/javascript/customize-twitter-share-button/)
 
 ## Assets
 
